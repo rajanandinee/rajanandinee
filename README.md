@@ -1,5 +1,20 @@
+
 # 💫 About Me:
- 💫 About Me<br><br>🔭 I'm currently working on **backend development and building practical software projects.**<br><br>👯 I'm looking to collaborate on **open-source projects, web applications, and software development solutions.**<br><br>🤝 I'm looking for help with **system design, scalable backend architecture, and advanced DSA.**<br><br>🌱 I'm currently learning **Java, Data Structures & Algorithms, and Cloud Technologies.**<br><br>💬 Ask me about **Java, Python, FastAPI, REST APIs, MongoDB, and my projects.**<br><br>⚡ Fun fact: **I'm a State-Level Rajyapuraskar Award holder and a former sports captain who believes in teamwork, consistency, and learning from challenges.**
+
+🔭 I'm currently working on **AI-powered applications, backend systems, and scalable software solutions.**<br><br>
+
+👯 I'm looking to collaborate on **Open Source, AI/ML, Backend Development, and innovative software projects.**<br><br>
+
+🤝 I'm looking for help with **system design, scalable architectures, and advanced problem-solving.**<br><br>
+
+🌱 I'm currently learning **Advanced Java, Spring Boot, DSA, LLMs, RAG, and Cloud Technologies.**<br><br>
+
+💬 Ask me about **Java, Python, FastAPI, REST APIs, MongoDB, and AI-powered applications.**<br><br>
+
+🧠 Recently built **NeuroRoute** – an adaptive AI inference pipeline featuring intelligent model routing, RAG, confidence checking, and compute-budget management.<br><br>
+
+⚡ Fun fact: **I'm a State-Level Rajyapuraskar Award holder and a former sports captain who believes in teamwork, consistency, and learning through challenges.**
+
 
 
 ## 🌐 Socials:
